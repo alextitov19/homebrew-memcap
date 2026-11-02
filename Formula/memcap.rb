@@ -1,8 +1,8 @@
 class Memcap < Formula
   desc "Keep AI coding agents inside a RAM budget on macOS"
   homepage "https://github.com/alextitov19/memcap"
-  url "https://github.com/alextitov19/memcap/archive/refs/tags/v0.32.6.tar.gz"
-  sha256 "c239164a723046b45a6345408d88a80370ab7050e23f5408f4755f40e48d3d98"
+  url "https://github.com/alextitov19/memcap/archive/refs/tags/v0.32.7.tar.gz"
+  sha256 "e73179c0775beeec0d25af268812771f128bf1e611bb46356ce06ffa702233d4"
   license "MIT"
 
   depends_on "jq"
@@ -40,6 +40,9 @@ class Memcap < Formula
       New installations: run `memcap init` to install memcap's own LaunchAgent.
       Existing installations do not need init again. Upgrades preserve the
       owner pause, live policy, Docker settings and agent hook trust.
+
+      v0.32.7 keeps a simulator booted while an agent's queued job names it,
+      and agent reports now say whether memcap itself acted recently.
 
       v0.32.6 makes `memcap help` readable and tells init users how to add
       agent hooks later when no Claude Code or Codex profile exists yet.
